@@ -139,3 +139,34 @@
 ### 相关文档
 - [Microsoft 官方 WSL 文档](https://learn.microsoft.com/zh-cn/windows/wsl/install)
 - [Ubuntu Windows 版文档](https://ubuntu.com/wsl)
+
+
+
+
+## Ubuntu 官方下载链接
+
+### 1. **Microsoft Store 链接**
+- Ubuntu 22.04 LTS：[Ubuntu 22.04 LTS - Microsoft Store](https://www.microsoft.com/store/productId/9PDXVPNCQJ27)
+- Ubuntu 20.04 LTS：[Ubuntu 20.04 LTS - Microsoft Store](https://www.microsoft.com/store/productId/9N9TNGVNDL3Q)
+
+### 2. **Ubuntu 官方网站直接下载**
+- Ubuntu Desktop：[https://ubuntu.com/download/desktop](https://ubuntu.com/download/desktop)
+- Ubuntu WSL 专用版本：[https://ubuntu.com/download/wsl](https://ubuntu.com/download/wsl)
+
+### 3. **WSL 官方安装命令（如果网络允许）**
+```powershell
+# 直接下载最新 Ubuntu
+wsl --install -d Ubuntu
+```
+
+### 4. **备用下载镜像（中国用户推荐）**
+- 阿里云镜像：[https://mirrors.aliyun.com/ubuntu-releases/](https://mirrors.aliyun.com/ubuntu-releases/)
+- 清华大学镜像：[https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/](https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/)
+- 中科大镜像：[https://mirrors.ustc.edu.cn/ubuntu-releases/](https://mirrors.ustc.edu.cn/ubuntu-releases/)
+
+### 推荐方案
+1. **首选**：使用 Microsoft Store 链接，虽然需要国内网络环境
+2. **备选**：从 Ubuntu 官网下载，然后按照官方 WSL 安装指南进行安装
+3. **镜像站**：从国内镜像站下载 ISO 文件，可通过虚拟机方式安装
+
+需要我提供从 ISO 文件安装 WSL 的详细步骤吗？
